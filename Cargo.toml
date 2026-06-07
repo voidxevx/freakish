@@ -1,0 +1,10 @@
+[package]
+name = "chezz"
+version = "0.1.0"
+edition = "2024"
+
+[lints.rust]
+unused = "allow"
+
+[dependencies]
+crossterm = "0.29.0"
